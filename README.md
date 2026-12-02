@@ -219,6 +219,7 @@ Both on [Bitcoin](https://github.com/sCrypt-Inc/snarkjs) and [Ethereum](https://
 - [Monero: Private Digital Currency](https://www.getmonero.org) (Bulletproofs)
 - [Mina Protocol: A Constant-Size Blockchain](https://minaprotocol.com/) (recursive SNARKs)
 - [Namada: Asset Agnostic, Multichain privacy](https://namada.net/) (SNARKs)
+- [Newsatoshi: Private, Post-Quantum Digital Cash](https://newsatoshi.org/) (pure NIST SHA-2/384 Winterfell STARKs + 9,349-line Lean 4 AIR proof)
 
 ### Games
 - [Incomplete Information Games on Bitcoin](https://xiaohuiliu.medium.com/incomplete-information-games-on-bitcoin-d79408050882)
